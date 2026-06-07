@@ -1,0 +1,40 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+
+# env files
+.env
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor files
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# bun lock
+*.lockb
+
+# local runtime files
+*.local
+
+# coverage output
+coverage/
+
+# system files
+Thumbs.db
+
+# Python virtual environments
+server/imagegen_venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
